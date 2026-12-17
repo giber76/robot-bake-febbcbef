@@ -34,6 +34,7 @@ def main():
         picture = os.path.join(os.getcwd(), "entry.png")
     check_png(picture)
     out_dir = os.environ.get("MAKEFUN_OUTPUT_DIR", "/output")
+    # Copy byte-for-byte so the submitted image is exactly the checked one.
     os.makedirs(out_dir, exist_ok=True)
     shutil.copyfile(picture, os.path.join(out_dir, "entry.png"))
     return 0
