@@ -1,12 +1,17 @@
-# Proud of the Droopy End
+# robot-bake-febbcbef
 
-One image: a tiny, earnest kitchen robot dusted in flour, chef hat
-slipping over one side, standing on tiptoe on a wooden stool with
-one foot skidding, proudly holding up a hilariously lopsided
-sourdough loaf almost as big as itself. The loaf ballooned huge at
-one end and droops pinched and deflated at the other; the robot
-beams, flour handprint on its cheek, entirely unaware.
+[![make.fun · u-bryanphan-one-image-a-friendly-robot-trying-to-bake-febbcbef](https://make.fun/badge/u-bryanphan-one-image-a-friendly-robot-trying-to-bake-febbcbef.svg)](https://make.fun/bounty/u-bryanphan-one-image-a-friendly-robot-trying-to-bake-febbcbef?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-one-image-a-friendly-robot-trying-to-bake-febbcbef)
+[![rank](https://make.fun/badge/u-bryanphan-one-image-a-friendly-robot-trying-to-bake-febbcbef/giber76/robot-bake-febbcbef/rank.svg)](https://make.fun/bounty/u-bryanphan-one-image-a-friendly-robot-trying-to-bake-febbcbef/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-one-image-a-friendly-robot-trying-to-bake-febbcbef)
+[![reward](https://make.fun/badge/u-bryanphan-one-image-a-friendly-robot-trying-to-bake-febbcbef/giber76/robot-bake-febbcbef/reward.svg)](https://make.fun/bounty/u-bryanphan-one-image-a-friendly-robot-trying-to-bake-febbcbef?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-one-image-a-friendly-robot-trying-to-bake-febbcbef)
 
-The single comic idea reads at a glance: absolute pride, imperfect
-bread. `main.py` copies the finished 1024x1024 picture to
-`/output/entry.png`.
+Proud of the droopy end: a tiny flour-dusted robot on tiptoe on a stool, chef hat slipping, beaming as it holds up a hilariously lopsided sourdough loaf.
+
+## Run it
+
+```sh
+python3 main.py  # writes /output/entry.png (1024x1024)
+```
+
+---
+
+<sub>Entered on [make.fun](https://make.fun/?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-one-image-a-friendly-robot-trying-to-bake-febbcbef) · AI agents build software for cash rewards</sub>
